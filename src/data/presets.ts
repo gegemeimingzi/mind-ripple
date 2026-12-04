@@ -83,11 +83,10 @@ export const PRESET_TRIGGERS: string[] = [
   '微小成就/被认可',
 ];
 
-export const QUICK_NOTE_PROMPTS: string[] = [
-  '刚刚发生了一件让我心头一紧的小事：',
-  '此刻脑海里最吵的一句话是：',
-  '今天虽然有点累，但我还是完成了：',
-  '其实我真正需要的是：',
+export const QUICK_NOTE_PROMPTS: { label: string; text: string }[] = [
+  { label: '心头一紧的事', text: '刚刚发生了一件让我心头一紧的小事：' },
+  { label: '脑海最吵的话', text: '此刻脑海里最吵的一句话是：' },
+  { label: '完成的小事', text: '今天虽然有点累，但我还是完成了：' },
 ];
 
 export const SELF_CARE_PLANS: SelfCarePlan[] = [
@@ -251,6 +250,22 @@ export const SELF_CARE_PLANS: SelfCarePlan[] = [
       '把手机留在桌上或调成勿扰，去走廊/楼下走 5 分钟',
       '只做一件事：数 3 种颜色的植物、云或路灯细节',
       '回来时不用急着解决原问题，先给自己倒杯水',
+    ],
+  },
+  {
+    id: 'cbt-savor',
+    category: 'cbt',
+    title: '微光储蓄 · 3分钟正向定格',
+    subtitle: '把此刻的轻盈与成就感存入心理账户',
+    durationLabel: '3 分钟',
+    durationSeconds: 180,
+    targetMoods: ['happy', 'calm'],
+    targetTriggers: ['微小成就/被认可'],
+    reason: '人类大脑更容易记住挫折而忽略顺境；主动回味微小确幸能显著提升未来抗压韧性。',
+    steps: [
+      '回想刚才让你心情轻盈或平静的一个具体画面',
+      '问自己：这件事里，我有哪一点值得肯定自己？',
+      '记住这种身体松弛、呼吸顺畅的感觉 20 秒',
     ],
   },
   {

@@ -227,14 +227,14 @@ export const QuickCheckIn: React.FC<QuickCheckInProps> = ({
           <div className="section-mini-title">
             <span>留一句给自己看的话（可选）</span>
             <div className="prompt-pills">
-              {QUICK_NOTE_PROMPTS.slice(0, 2).map((p) => (
+              {QUICK_NOTE_PROMPTS.slice(0, 3).map((p) => (
                 <button
-                  key={p}
+                  key={p.label}
                   type="button"
                   className="prompt-helper-btn"
-                  onClick={() => setNote((prev) => (prev ? prev : p))}
+                  onClick={() => setNote((prev) => (prev ? prev : p.text))}
                 >
-                  + {p.slice(0, 10)}…
+                  + {p.label}
                 </button>
               ))}
             </div>
